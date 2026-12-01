@@ -1,0 +1,10 @@
+<script>
+export default {
+  onCreate () {
+    console.info('Band 9 Install Test app created')
+  },
+  onDestroy () {
+    console.info('Band 9 Install Test app destroyed')
+  }
+}
+</script>
