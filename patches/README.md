@@ -1,33 +1,33 @@
-# Возможности патчей Mi Fitness Mod
+# Danh sách chức năng của các bản vá Mi Fitness Mod
 
-| Патч | Назначение |
+| Bản vá | Chức năng |
 |---|---|
-| 00-core | Основные функции мода и дополнительные пункты меню |
-| 01-watchface-install | Установка циферблатов из файла и отображение локальных циферблатов |
-| 02-rpk-third-party-apps | Установка и управление RPK на совместимых устройствах |
-| 03-hyperos3-signature | Совместимость подключения на HyperOS |
-| 04-notifications-dedup | Уменьшение повторов уведомлений |
-| 05-dnd-sync | Синхронизация «Не беспокоить» и пауза активного экрана при DND телефона для глобальной Smart Band 10 |
-| 06-china-region | Изменения региональных ограничений приложения |
-| 07-hide-health-summary | Переключатель скрытия сводки здоровья |
-| 08-manual-weather-location | Ручная локация погоды |
-| 09-app-language | Выбор языка браслета |
-| 10-android-compat | Совместимость установки файлов с версиями Android |
-| 11-no-secret-logs | Секрет сессии не пишется в журнал |
-| 12-firmware-install | Установка прошивки из файла с проверками |
-| 13-disable-firebase-stats | Отключение статистики Firebase |
-| 14-fix-copyfile | Исправления копирования файлов |
-| 16-guard-stock-ota | Защита от неподходящего штатного OTA |
-| 17-skip-guide-webpage | Пропуск завершающей веб-страницы руководства |
-| 18-github-update-check | Проверка и загрузка обновлений мода с подтверждением установки Android |
-| 19-phone-steps-off | Отключение учёта шагов телефона на Xiaomi |
-| 20-declutter | Скрытие рекламы и лишних элементов, исправления подписей интерфейса |
-| 21-log-export | Сохранение и отправка журналов, маскировка чувствительных данных |
-| 22-nfc-door-cards | Русские строки NFC-ключей и обновление списка карт |
-| 23-recorder-experiment | Исследовательский компонент; в обычный APK не включается |
-| 24-face-sync-fallback | Повтор получения циферблатов при определённой ошибке чтения |
-| 25-miui-todo-access | Защита от отправки пустого списка задач при отсутствии доступа к MIUI |
-| 26-notification-text | Уведомления без emoji, верхний регистр и пауза пересылки при «Не беспокоить» на телефоне. Все три опции по умолчанию выключены |
-| 27-phone-alarm-import | Подстановка времени ближайшего системного будильника при создании будильника браслета |
+| 00-core | Chức năng cốt lõi và các mục menu bổ sung |
+| 01-watchface-install | Cài mặt đồng hồ từ tệp và hiển thị mặt đồng hồ cục bộ |
+| 02-rpk-third-party-apps | Cài đặt và quản lý ứng dụng RPK trên thiết bị tương thích |
+| 03-hyperos3-signature | Tương thích kết nối trên HyperOS |
+| 04-notifications-dedup | Giảm thông báo trùng lặp |
+| 05-dnd-sync | Đồng bộ Không làm phiền và tạm dừng màn hình luôn bật khi điện thoại bật Không làm phiền trên Smart Band 10 bản toàn cầu |
+| 06-china-region | Điều chỉnh giới hạn khu vực của ứng dụng |
+| 07-hide-health-summary | Công tắc ẩn phần tổng quan sức khỏe |
+| 08-manual-weather-location | Đặt vị trí thời tiết thủ công |
+| 09-app-language | Chọn ngôn ngữ hiển thị trên vòng đeo tay |
+| 10-android-compat | Tương thích cài đặt tệp với các phiên bản Android |
+| 11-no-secret-logs | Không ghi mã bí mật phiên đăng nhập vào nhật ký |
+| 12-firmware-install | Cài phần mềm vòng từ tệp, kèm bước kiểm tra |
+| 13-disable-firebase-stats | Tắt thống kê Firebase |
+| 14-fix-copyfile | Sửa lỗi sao chép tệp |
+| 16-guard-stock-ota | Ngăn cập nhật OTA gốc không phù hợp |
+| 17-skip-guide-webpage | Bỏ qua trang web cuối của phần hướng dẫn |
+| 18-github-update-check | Kiểm tra và tải bản cập nhật; Android yêu cầu xác nhận cài đặt |
+| 19-phone-steps-off | Không tính bước chân từ điện thoại Xiaomi |
+| 20-declutter | Ẩn quảng cáo và thành phần thừa; sửa nhãn giao diện |
+| 21-log-export | Lưu và gửi nhật ký, che dữ liệu nhạy cảm |
+| 22-nfc-door-cards | Việt hóa nội dung thẻ NFC và làm mới danh sách thẻ |
+| 23-recorder-experiment | Thành phần thử nghiệm; không đưa vào APK thông thường |
+| 24-face-sync-fallback | Thử lấy lại danh sách mặt đồng hồ khi gặp một lỗi đọc cụ thể |
+| 25-miui-todo-access | Ngăn gửi danh sách tác vụ trống khi không có quyền truy cập MIUI |
+| 26-notification-text | Bỏ emoji, chuyển chữ in hoa và tạm dừng chuyển tiếp thông báo khi điện thoại bật Không làm phiền. Cả ba tùy chọn mặc định tắt |
+| 27-phone-alarm-import | Lấy giờ báo thức hệ thống gần nhất khi tạo báo thức cho vòng |
 
-Наличие патча не гарантирует поддержку функции каждой моделью устройства. Текущие ограничения указаны в основном README и описании релиза.
+Có bản vá không đồng nghĩa mọi mẫu thiết bị đều hỗ trợ chức năng đó. Giới hạn hiện tại được ghi trong README chính và mô tả từng bản phát hành.
