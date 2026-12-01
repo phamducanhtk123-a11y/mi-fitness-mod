@@ -117,3 +117,12 @@
 **Firemoon**, **PerezChilli**, **bugreporter**, **Stranger21ufa**, **Antonbeard**, **Antidote** — за модификации, исправления, переводы и исследования.
 
 Проект не связан с Xiaomi.
+
+
+## Kiểm tra cài ứng dụng Vela trên Smart Band 9
+
+Màn hình **Thiết bị → Sản phẩm/Ứng dụng bên thứ ba** đã được triển khai trong patch `02-rpk-third-party-apps`. Nó chọn và kiểm tra file RPK, chuyển file qua luồng cài đặt của app shop Mi Fitness, theo dõi trạng thái truyền/cài, liệt kê app trên vòng và chỉ hiện nút gỡ cho app mà firmware báo có thể gỡ.
+
+Dự án thử nghiệm Vela tối giản nằm tại `samples/band9-install-test/`. Mở thư mục này bằng Xiaomi AIoT-IDE để đóng gói RPK. Đây là một app thử nghiệm không yêu cầu quyền sức khỏe, vị trí hoặc mạng; màn hình và bộ đếm cảm ứng giúp xác nhận cả cài đặt lẫn khởi chạy.
+
+**Lưu ý:** mã nguồn RPK installer đã có trong repository; việc tạo sample project không chứng minh Band 9 firmware 2.3.98 chấp nhận RPK. Cần build RPK bằng AIoT-IDE và thử trên vòng thực tế với Mi Fitness 3.60.0i. Nếu firmware từ chối hoặc không khởi chạy, lưu lại mã trạng thái và log để xác định giới hạn tương thích. Không có firmware nào bị thay đổi.
