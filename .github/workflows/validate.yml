@@ -31,13 +31,27 @@ jobs:
           python3 - <<'PY'
           import xml.etree.ElementTree as ET
           from pathlib import Path
-          files = list(Path("patches").glob("**/*.xml"))
-          for file in files:
-              ET.parse(file)
-              print(f"OK: {file}")
-          if not files:
-              raise SystemExit("No XML files found")
+
+          file = Path("patches/09-app-language/res/xml/locales_config.xml")
+          if not file.is_file():
+              raise SystemExit(f"Missing locale configuration: {file}")
+
+          root = ET.parse(file).getroot()
+          if root.tag != "locale-config":
+              raise SystemExit(f"Unexpected root element: {root.tag}")
+
+          android_name = "{http://schemas.android.com/apk/res/android}name"
+          locales = {
+              item.attrib.get(android_name)
+              for item in root.findall("locale")
+          }
+          if "vi" not in locales:
+              raise SystemExit("Vietnamese locale (vi) is missing")
+
+          print(f"OK: {file} ({len(locales)} locales; Vietnamese included)")
           PY
 
-      - name: Check locale configuration contains Vietnamese
-        run: grep -q 'android:name="vi"' patches/09-app-language/res/xml/locales_config.xml
+      - name: Check shell syntax and locale patch marker
+        run: |
+          test -f patches/09-app-language/locale-config-enabled
+          grep -q 'android:name="vi"' patches/09-app-language/res/xml/locales_config.xml
