@@ -1,0 +1,5 @@
+<string name="markus_import_phone_alarm">Lấy giờ báo thức gần nhất từ điện thoại</string>
+<string name="markus_import_phone_alarm_none">Điện thoại không có báo thức sắp tới.</string>
+<string name="markus_import_phone_alarm_later">Vòng không thể đặt báo thức vào ngày đó.</string>
+<string name="markus_import_phone_alarm_date_note">Báo thức gần nhất trên điện thoại được đặt vào %1$s.\nNếu chọn chế độ một lần, báo thức trên vòng sẽ được đặt vào %2$s.\n\nBạn có thể chỉ lấy giờ và phút, sau đó chọn lịch lặp lại trước khi lưu.</string>
+<string name="markus_import_phone_alarm_time_only">Chỉ lấy giờ</string>
