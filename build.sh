@@ -245,6 +245,11 @@ for p in "${PATCHES[@]}"; do
     [ -d "$WORK/java/$(basename "$p")/smali" ] && cp -r "$WORK/java/$(basename "$p")/smali/." "$NEWDEX/"
 done
 echo "   $(find "$NEWDEX" -name '*.smali' | wc -l) classes -> $(basename "$NEWDEX")"
+# Copy patch resources (e.g. res/xml/locales_config.xml) into the decoded APK.
+for p in "${PATCHES[@]}"; do
+    [ -d "$p/res" ] || continue
+    cp -r "$p/res/." "$SRC/res/"
+done
 
 # Is the member (" name(args)ret" or " name:type") declared by the class or by one of its parents and interfaces?
 # App classes are searched in the decompiled tree (declaration lines only), framework classes (java/, android/)
