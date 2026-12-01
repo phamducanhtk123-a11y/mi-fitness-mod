@@ -1,0 +1,5 @@
+<string name="markus_simple_zen_sync">Đồng bộ Không làm phiền đơn giản</string>
+<string name="markus_simple_zen_sync_summary">Dành cho vòng không hỗ trợ đồng bộ quy tắc: khi bật hoặc tắt Không làm phiền trên điện thoại, trạng thái sẽ được gửi sang vòng.</string>
+<string name="markus_pause_aod_dnd">Tắt màn hình luôn bật khi bật Không làm phiền</string>
+<string name="markus_pause_aod_dnd_summary">Tạm dừng màn hình luôn bật trên vòng khi điện thoại bật Không làm phiền. Sau đó khôi phục chế độ và lịch trước đó.</string>
+<string name="markus_pause_aod_dnd_unavailable">Vòng đã từ chối hai yêu cầu AOD. Không thể tự động tạm dừng trên phiên bản phần mềm này. Ứng dụng sẽ kiểm tra lại sau khi cập nhật phần mềm vòng.</string>
