@@ -1,0 +1,6 @@
+<string name="markus_notification_no_emoji">Thông báo không có biểu tượng cảm xúc</string>
+<string name="markus_notification_no_emoji_summary">Loại bỏ biểu tượng cảm xúc khỏi tiêu đề và nội dung thông báo gửi đến vòng. Mặc định tắt.</string>
+<string name="markus_notification_uppercase">Thông báo viết hoa</string>
+<string name="markus_notification_uppercase_summary">Gửi tiêu đề và nội dung thông báo bằng CHỮ IN HOA. Mặc định tắt.</string>
+<string name="markus_notification_pause_dnd">Tạm dừng thông báo khi điện thoại bật Không làm phiền</string>
+<string name="markus_notification_pause_dnd_summary">Thông báo ứng dụng mới sẽ chỉ hiển thị trên điện thoại trong khi bật Không làm phiền và không được chuyển tiếp sau đó.</string>
