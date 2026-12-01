@@ -1,128 +1,115 @@
 # Mi Fitness Mod
 
-Неофициальная модификация **Mi Fitness 3.60.0i** для браслетов и часов Xiaomi. Русский интерфейс, arm64-v8a и armeabi-v7a.
+Bản sửa đổi không chính thức của **Mi Fitness 3.60.0i** dành cho vòng đeo tay và đồng hồ Xiaomi. Dự án hỗ trợ giao diện tiếng Việt, kiến trúc arm64-v8a và armeabi-v7a.
 
-[Скачать последнюю сборку](https://github.com/rbntermit/mi-fitness-mod/releases/latest) · [Все версии](https://github.com/rbntermit/mi-fitness-mod/releases)
+- [Tải bản phát hành mới nhất](https://github.com/rbntermit/mi-fitness-mod/releases/latest)
+- [Xem tất cả phiên bản](https://github.com/rbntermit/mi-fitness-mod/releases)
 
-## Возможности
+## Tính năng
 
-- Ручная подстановка времени ближайшего системного будильника при добавлении будильника браслета.
-- Циферблаты и приложения для совместимых устройств из файла.
-- Установка прошивки из файла с проверками модели, версии, ветки и заряда.
-- Уменьшение повторов уведомлений и синхронизация режима «Не беспокоить».
-- Пауза пересылки уведомлений приложений при режиме «Не беспокоить» на телефоне. По умолчанию выключена.
-- Пауза активного экрана (AOD) при «Не беспокоить» на телефоне на совместимых прошивках глобальной Smart Band 10. По умолчанию выключена.
-- Сборка 10: «Уведомления без смайликов» и «Уведомления в верхнем регистре», оба переключателя по умолчанию выключены.
-- Русский раздел NFC-ключей и обновление списка карт после возврата на экран.
-- Журналы приложения, устройства и этапов входа: «Сохранить как…» и «Поделиться».
-- Обновление мода из приложения. Проверка при открытии — раз в 6 часов; ручная проверка доступна сразу.
-- Скрытие рекламы и лишних элементов интерфейса, ручная локация погоды и выбор языка браслета.
-- Отключение учёта шагов телефона на Xiaomi.
-- Отключена статистика Firebase; мод не пишет секрет сессии в журнал.
+- Tự điền thủ công thời gian của báo thức hệ thống gần nhất trên điện thoại khi thêm báo thức cho vòng đeo tay.
+- Cài mặt đồng hồ và ứng dụng cho thiết bị tương thích từ tệp trên điện thoại.
+- Cài chương trình cơ sở từ tệp, kèm kiểm tra mẫu thiết bị, phiên bản, nhánh phát hành và mức pin.
+- Giảm thông báo trùng lặp và đồng bộ chế độ Không làm phiền.
+- Tạm dừng chuyển tiếp thông báo ứng dụng khi điện thoại bật chế độ Không làm phiền. Mặc định tắt.
+- Tạm dừng màn hình luôn bật (AOD) khi điện thoại bật Không làm phiền trên một số phiên bản phần mềm toàn cầu của Smart Band 10. Mặc định tắt.
+- Bản 10: thêm tùy chọn bỏ biểu tượng cảm xúc trong thông báo và chuyển thông báo thành CHỮ IN HOA. Cả hai mặc định tắt.
+- Việt hóa mục thẻ NFC và làm mới danh sách thẻ khi quay lại màn hình.
+- Ghi nhật ký ứng dụng, thiết bị và các bước đăng nhập; hỗ trợ lưu và chia sẻ nhật ký.
+- Kiểm tra và cập nhật bản sửa đổi ngay trong ứng dụng. Tự kiểm tra khi mở ứng dụng tối đa mỗi 6 giờ; có thể kiểm tra thủ công bất cứ lúc nào.
+- Ẩn quảng cáo và thành phần giao diện thừa, đặt vị trí thời tiết thủ công và chọn ngôn ngữ cho vòng đeo tay.
+- Tắt tính bước chân từ điện thoại trên điện thoại Xiaomi.
+- Tắt thống kê Firebase; không ghi thông tin bí mật của phiên đăng nhập vào nhật ký.
 
-Доступность функций зависит от модели устройства. Мод не добавляет отсутствующее оборудование и не гарантирует работу неподдерживаемых устройством функций.
+Tính khả dụng phụ thuộc vào mẫu thiết bị và phiên bản phần mềm. Bản sửa đổi không thể bổ sung phần cứng còn thiếu và không đảm bảo những chức năng mà thiết bị không hỗ trợ.
 
-## Изменения по версиям
+## Thay đổi theo phiên bản
 
-### Сборка 18
+### Bản 18
+- Trong màn hình tạo báo thức mới trên vòng, thêm nút **Lấy giờ báo thức gần nhất từ điện thoại**. Đường dẫn: Thiết bị → Ứng dụng cài sẵn → Báo thức → Thêm.
+- Nếu ngày báo thức khác nhau, Mi Fitness hiển thị cả hai ngày và cho phép chọn **Chỉ lấy giờ**.
+- Sau khi lấy giờ, có thể thiết lập **Lặp lại** và bật **Đánh thức thông minh** nếu vòng hỗ trợ. Lưu báo thức bằng dấu tích.
 
-- В редакторе нового будильника браслета появилась кнопка «Взять время ближайшего будильника с телефона». Путь — Устройство → Предустановленные приложения → Будильник → Добавить.
-- Если дата сигнала отличается, Mi Fitness показывает обе даты и предлагает «Взять только время».
-- После подстановки можно настроить «Повтор» и включить «Смарт-пробуждение», если его поддерживает браслет. Будильник сохраняется по галочке.
+### Bản 17
+- Trong khi chờ đăng nhập Tài khoản Xiaomi, có thể mở nhật ký các bước hoặc đóng màn hình đăng nhập. Nhật ký lưu các bước và thời điểm thực hiện.
+- Nếu không chuẩn bị được mặt đồng hồ từ tệp, ứng dụng hiển thị mã lỗi. Nếu truyền RPK thất bại, ứng dụng gợi ý kiểm tra đúng mẫu thiết bị.
 
-### Сборка 17
+### Bản 16
+- Sau hai lần thiết bị từ chối đọc AOD, bản sửa đổi ngừng gửi yêu cầu lặp lại trên phiên bản phần mềm đó và hiển thị lý do trong cài đặt. Sau khi cập nhật phần mềm vòng, ứng dụng sẽ kiểm tra lại.
+- Khi Google từ chối kiểm tra điều kiện, nhật ký liên kết Wear OS lưu nhóm lỗi nếu có. Nội dung ngoại lệ, dữ liệu tài khoản và mã định danh không được ghi vào nhật ký.
 
-- Во время ожидания входа в Xiaomi Account можно открыть журнал этапов или закрыть вход. Журнал содержит этапы и время их выполнения.
-- При отказе подготовки циферблата из файла появляется сообщение с кодом ошибки. При ошибке передачи RPK приложение подсказывает проверить точную модель устройства.
+### Bản 15
+- **Thiết bị → Khác → Cài đặt → Tắt màn hình luôn bật khi Không làm phiền**. Tùy chọn dành cho Smart Band 10 bản toàn cầu; tạm tắt AOD khi điện thoại bật Không làm phiền và khôi phục chế độ cùng lịch trước đó sau khi tắt Không làm phiền hoặc khi kết nối lại.
 
-### Сборка 16
+### Bản 14
+- **Thiết bị → Khác → Cài đặt → Không chuyển tiếp thông báo khi Không làm phiền**. Khi điện thoại bật chế độ này, thông báo ứng dụng mới chỉ nằm trên điện thoại và không được gửi bù sau đó. Cuộc gọi và báo thức vẫn xử lý theo cơ chế gốc.
 
-- После двух отказов чтения AOD мод прекращает повторять запросы для этой версии прошивки и показывает причину в настройках. После обновления прошивки проверка снова доступна. Сохранённый режим по-прежнему можно восстановить, если мод успел отключить AOD.
-- При отказе проверки условий Google журнал привязки Wear OS сохраняет категорию ошибки, если она указана в ответе. Текст исключения, данные аккаунта и идентификаторы в журнал не добавляются.
+### Bản 13
+- Đồng bộ Không làm phiền đơn giản phản hồi sự kiện hệ thống Android khi chế độ thay đổi.
+- Khi bật đồng bộ gốc trong cài đặt vòng, chế độ đơn giản sẽ gửi lại trạng thái hiện tại của điện thoại. Nhật ký có thêm sự kiện và bộ lọc Android để hỗ trợ tìm lỗi.
 
-### Сборка 15
+### Bản 12
+- Nếu bước kiểm tra điều kiện Google khi thiết lập Wear OS thất bại, Mi Fitness hiển thị thông báo và đề nghị mở nhật ký hoặc thoát thiết lập.
+- Nhật ký lưu kết quả cửa sổ Google và mã lỗi kiểm tra đồng ý nếu SDK cung cấp.
 
-- **Устройство → Ещё → Настройки → Выключать активный экран при «Не беспокоить»**. Опция для глобальной Smart Band 10 временно выключает AOD при DND телефона и восстанавливает прежний режим и расписание после выключения DND или при следующем подключении.
+### Bản 11
+- Nhật ký lưu ảnh chụp trạng thái Wear OS mới nhất khi bắt đầu ghi và khi lưu 15 phút gần nhất.
+- Nhật ký phân biệt trạng thái chờ danh sách đồng hồ, lỗi SDK, danh sách trống và trường hợp đồng hồ đã lưu không xuất hiện trong danh sách Google. Không đưa mã định danh vào phần tổng hợp.
+- Bổ sung chẩn đoán cho Watch 5; chưa tuyên bố đã sửa lỗi kết nối và đồng bộ.
 
-### Сборка 14
+### Bản 10
+- Thêm **Thông báo không có biểu tượng cảm xúc** và **Thông báo viết hoa** tại **Thiết bị → Khác → Cài đặt**. Cả hai mặc định tắt.
+- Cài đặt áp dụng cho thông báo mới mà không cần khởi động lại ứng dụng.
+- Xử lý tiêu đề, nội dung và thông báo nhiều phần; hỗ trợ emoji tổ hợp, cờ và tông màu da. Thông tin nhạc và thông báo trên màn hình điện thoại không bị thay đổi.
 
-- **Устройство → Ещё → Настройки → Не пересылать уведомления при «Не беспокоить»**. При активном режиме на телефоне новые уведомления приложений остаются на телефоне. После выключения режима пропущенные сообщения не отправляются, а новые снова приходят на браслет. Звонки и будильники обрабатываются штатно.
+### Bản 9
+- Với một lỗi đọc mặt đồng hồ hiện tại cụ thể trên Band 9 Pro, ứng dụng thử lấy lại thông tin qua danh sách đầy đủ. Các lỗi đồng bộ khác vẫn được hiển thị.
+- Sửa danh sách mặt đồng hồ phân trang để giữ lại toàn bộ trang đã nhận.
+- Nếu không có quyền truy cập tác vụ MIUI, lỗi đọc sẽ không khiến ứng dụng gửi danh sách trống sang thiết bị.
+- Kiểm tra cập nhật bản sửa đổi khi mở ứng dụng mỗi 6 giờ thay vì mỗi ngày.
+- Bổ sung chẩn đoán Xiaomi Watch 5.
 
-### Сборка 13
+### Bản 8
+- Sửa việc gửi trạng thái Không làm phiền đơn giản cho thiết bị không hỗ trợ đồng bộ quy tắc.
+- Sửa xử lý xác nhận và lỗi Không làm phiền; phản hồi cũ không ghi đè trạng thái mới.
 
-- Простая синхронизация «Не беспокоить» реагирует на системное событие Android о смене режима.
-- После включения штатной синхронизации в настройках браслета простой режим заново передаёт текущее состояние телефона. В журнал добавлены события и значение фильтра Android для разбора проблем с DND.
+## Cài đặt và cập nhật
 
-### Сборка 12
+Tải APK đã đóng gói từ mục Releases. Nếu cài đè lên bản sửa đổi trước đó có cùng chữ ký, ứng dụng sẽ cập nhật mà không cần gỡ và giữ nguyên dữ liệu.
 
-- Если этап условий Google при настройке Wear OS завершается ошибкой, Mi Fitness показывает сообщение и предлагает открыть журнал или выйти из настройки. Журнал можно открыть до привязки часов.
-- В журнал добавлены результат окна Google и код ошибки проверки согласия, когда SDK его предоставляет.
+Từ Band 6 trở lên, có thể cập nhật trong ứng dụng tại **Thiết bị → Khác → Cập nhật bản sửa đổi**. Người dùng chủ động tải xuống và Android yêu cầu xác nhận trước khi cài đặt. Tệp và chữ ký APK được kiểm tra trước khi cài.
 
-### Сборка 11
+Không thể cài bản sửa đổi đè lên Mi Fitness chính thức vì chữ ký khác nhau. Khi chuyển lần đầu, cần gỡ ứng dụng chính thức; dữ liệu cục bộ của ứng dụng đó sẽ bị xóa.
 
-- В журнал добавляется свежий снимок состояния Wear OS при начале записи и сохранении последних 15 минут.
-- Журнал различает ожидание списка часов, ошибку SDK, пустой список и отсутствие сохранённых часов в списке Google. Идентификаторы в сводку не выводятся.
-- Диагностика повторяется при последующих обращениях, чтобы состояние не пропадало из новой записи журнала.
-- Дополнена диагностика Watch 5; исправление подключения и синхронизации пока не заявляется.
+## Giới hạn đã biết
 
-### Сборка 10
+- Đồng bộ và mục mặt đồng hồ của Xiaomi Watch 5 hiện chưa được khắc phục.
+- Đồng bộ Không làm phiền đơn giản cần bật công tắc riêng và mặc định đang tắt; khả năng sử dụng tùy mẫu thiết bị.
+- Máy ghi âm tích hợp của Smart Band 11 trên phần mềm toàn cầu hiện chưa được khôi phục.
+- NFC phụ thuộc phần cứng và phần mềm. Không tuyên bố hỗ trợ khóa cửa cho Smart Band 10 Pro.
+- Tùy chọn **Không tính bước chân từ điện thoại** chỉ hoạt động trên điện thoại Xiaomi.
+- Các mục **Hồ sơ**, **Tập luyện**, **Sức khỏe/Giấc ngủ** lấy từ APK và không được cập nhật từ máy chủ Xiaomi.
 
-- Добавлены «Уведомления без смайликов» и «Уведомления в верхнем регистре»: **Устройство → Ещё → Настройки**. Оба выключены по умолчанию.
-- Настройки применяются к новым уведомлениям без перезапуска приложения.
-- Обрабатываются заголовок, текст и составные сообщения. Учитываются составные emoji, флаги и оттенки кожи; музыкальная информация и уведомления на экране телефона не изменяются.
+## Phần mềm vòng đeo tay
 
-### Сборка 9
+Việc chuyển Smart Band 11 từ phần mềm Trung Quốc sang bản toàn cầu đã được nhiều người dùng kiểm tra. Không thể quay lại bản Trung Quốc bằng bản sửa đổi này. Sau khi chuyển, cập nhật hệ thống thông thường cho vòng đó sẽ bị khóa; các lần cập nhật tiếp theo phải thực hiện bằng tệp trong màn hình **Phần mềm vòng đeo tay**.
 
-- Для определённой ошибки чтения текущего циферблата на Band 9 Pro добавлен повтор через полный список циферблатов. Остальные ошибки синхронизации не скрываются.
-- Исправлен постраничный список циферблатов: сохраняются все полученные страницы.
-- При отсутствии доступа к задачам MIUI ошибка чтения не приводит к отправке пустого списка на устройство.
-- Проверка обновлений мода при открытии приложения — раз в 6 часов вместо суток.
-- Дополнена диагностика Xiaomi Watch 5.
+Cài nhầm phần mềm có thể làm hỏng thiết bị. Các bước kiểm tra của bản sửa đổi không loại bỏ được rủi ro này.
 
-### Сборка 8
+## Báo lỗi và góp ý
 
-- Исправлена отправка простого режима «Не беспокоить» для устройств без поддержки синхронизации правил.
-- Исправлена обработка подтверждений и ошибок DND; старый ответ не перезаписывает новое состояние.
+Khi gặp sự cố, hãy cung cấp mẫu thiết bị, phiên bản phần mềm vòng và số bản dựng của bản sửa đổi. Nhật ký nằm tại **Thiết bị → Khác → Nhật ký ứng dụng**. Hãy kiểm tra và che thông tin cá nhân trước khi gửi; chỉ gửi nhật ký qua tin nhắn riêng.
 
+## Cảm ơn
 
-## Установка и обновление
+Cảm ơn **Firemoon**, **PerezChilli**, **bugreporter**, **Stranger21ufa**, **Antonbeard** và **Antidote** vì các bản sửa đổi, sửa lỗi, bản dịch và nghiên cứu.
 
-Скачайте готовый APK из Releases. Поверх предыдущего мода с той же подписью он устанавливается без удаления и с сохранением данных приложения.
-
-Начиная с band-6 обновиться можно через **Устройство → Ещё → Обновление мода**. Загрузку запускает пользователь, установку подтверждает Android. Перед установкой проверяются файл и подпись APK.
-
-Поверх официального Mi Fitness мод не устанавливается из-за другой подписи. Для первого перехода официальное приложение потребуется удалить; его локальные данные будут удалены.
-
-## Известные ограничения
-
-- Синхронизация и раздел циферблатов Xiaomi Watch 5 пока не исправлены.
-- Простой DND включается отдельным переключателем, по умолчанию выключенным; доступность зависит от модели.
-- Штатный диктофон Smart Band 11 на глобальной прошивке пока не восстановлен.
-- Наличие NFC зависит от аппаратной версии и прошивки. Поддержка домофонных ключей на Smart Band 10 Pro не заявляется.
-- «Не учитывать шаги телефона» работает только на телефонах Xiaomi.
-- «Профиль», «Тренировка» и «Здоровье»/«Сон» берутся из APK и не обновляются с сервера Xiaomi.
-
-## Прошивки
-
-Переход Smart Band 11 с китайской прошивки на глобальную проверен многими пользователями. Возврат на китайскую через мод невозможен. После перехода штатное обновление для такого браслета заблокировано, дальнейшие обновления — файлом через экран «Прошивки».
-
-Неподходящая прошивка может повредить устройство. Проверки мода не отменяют этот риск.
-
-## Обратная связь
-
-При проблеме укажите модель устройства, версию прошивки и номер сборки мода. Журнал доступен в **Устройство → Ещё → Журнал приложения**. Перед отправкой проверьте личные данные и присылайте журнал только в личные сообщения.
-
-## Благодарности
-
-**Firemoon**, **PerezChilli**, **bugreporter**, **Stranger21ufa**, **Antonbeard**, **Antidote** — за модификации, исправления, переводы и исследования.
-
-Проект не связан с Xiaomi.
-
+Dự án không liên kết với Xiaomi.
 
 ## Kiểm tra cài ứng dụng Vela trên Smart Band 9
 
-Màn hình **Thiết bị → Sản phẩm/Ứng dụng bên thứ ba** đã được triển khai trong patch `02-rpk-third-party-apps`. Nó chọn và kiểm tra file RPK, chuyển file qua luồng cài đặt của app shop Mi Fitness, theo dõi trạng thái truyền/cài, liệt kê app trên vòng và chỉ hiện nút gỡ cho app mà firmware báo có thể gỡ.
+Mục **Thiết bị → Ứng dụng bên thứ ba** nằm trong bản vá `02-rpk-third-party-apps`. Chức năng này chọn và kiểm tra tệp RPK, chuyển tệp qua quy trình cài đặt của Mi Fitness, theo dõi trạng thái truyền và cài đặt, liệt kê ứng dụng trên vòng và chỉ hiện nút gỡ với ứng dụng mà phần mềm vòng báo là có thể gỡ.
 
-Dự án thử nghiệm Vela tối giản nằm tại `samples/band9-install-test/`. Mở thư mục này bằng Xiaomi AIoT-IDE để đóng gói RPK. Đây là một app thử nghiệm không yêu cầu quyền sức khỏe, vị trí hoặc mạng; màn hình và bộ đếm cảm ứng giúp xác nhận cả cài đặt lẫn khởi chạy.
+Ứng dụng Vela thử nghiệm tối giản nằm trong `samples/band9-install-test/`. Dùng Xiaomi AIoT-IDE để đóng gói thành RPK. Ứng dụng thử nghiệm không yêu cầu quyền sức khỏe, vị trí hay mạng; màn hình và bộ đếm chạm giúp xác nhận cả việc cài đặt lẫn khởi chạy.
 
-**Lưu ý:** mã nguồn RPK installer đã có trong repository; việc tạo sample project không chứng minh Band 9 firmware 2.3.98 chấp nhận RPK. Cần build RPK bằng AIoT-IDE và thử trên vòng thực tế với Mi Fitness 3.60.0i. Nếu firmware từ chối hoặc không khởi chạy, lưu lại mã trạng thái và log để xác định giới hạn tương thích. Không có firmware nào bị thay đổi.
+**Lưu ý:** mã nguồn trình cài RPK đã có trong kho mã. Việc tạo ứng dụng mẫu không chứng minh Band 9 với phần mềm 2.3.98 chấp nhận RPK. Cần tạo RPK bằng AIoT-IDE và thử trên vòng thật với Mi Fitness 3.60.0i. Nếu phần mềm vòng từ chối hoặc ứng dụng không khởi chạy, hãy lưu mã trạng thái và nhật ký để xác định giới hạn tương thích. Dự án không sửa đổi phần mềm vòng.
