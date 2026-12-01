@@ -2,15 +2,15 @@
   <div class="page">
     <text class="eyebrow">MI FITNESS MOD</text>
     <text class="title">Band 9</text>
-    <text class="subtitle">INSTALL TEST</text>
+    <text class="subtitle">ỨNG DỤNG THỬ NGHIỆM</text>
     <div class="status">
       <text class="status-mark">OK</text>
-      <text class="status-text">APP RUNNING</text>
+      <text class="status-text">ĐANG HOẠT ĐỘNG</text>
     </div>
-    <text class="body">Neu ban nhin thay man hinh nay tren vong deo tay, ung dung RPK da duoc cai va khoi chay.</text>
-    <text class="counter">Luot cham: {{count}}</text>
-    <input class="btn" type="button" value="KIEM TRA CAM UNG" onclick="tapTest">
-    <text class="footer">Vela Quick App - Test build 1</text>
+    <text class="body">Nếu bạn nhìn thấy màn hình này trên vòng đeo tay, ứng dụng RPK đã được cài đặt và khởi chạy thành công.</text>
+    <text class="counter">Số lần chạm: {{count}}</text>
+    <input class="btn" type="button" value="KIỂM TRA CẢM ỨNG" onclick="tapTest">
+    <text class="footer">Ứng dụng Vela - Bản thử nghiệm 1</text>
   </div>
 </template>
 
