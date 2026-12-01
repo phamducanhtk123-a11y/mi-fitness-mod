@@ -1,0 +1,43 @@
+name: Validate Mi Fitness Mod patches
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Check shell syntax
+        run: bash -n build.sh
+
+      - name: Validate locale configuration XML
+        run: |
+          python3 - <<'PY'
+          import xml.etree.ElementTree as ET
+          from pathlib import Path
+          files = list(Path("patches").glob("**/*.xml"))
+          for file in files:
+              ET.parse(file)
+              print(f"OK: {file}")
+          if not files:
+              raise SystemExit("No XML files found")
+          PY
+
+      - name: Check locale configuration contains Vietnamese
+        run: grep -q 'android:name="vi"' patches/09-app-language/res/xml/locales_config.xml
