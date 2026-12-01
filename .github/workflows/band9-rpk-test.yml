@@ -1,0 +1,45 @@
+name: Build Band 9 RPK test app
+
+on:
+  push:
+    paths:
+      - "samples/band9-install-test/**"
+      - ".github/workflows/band9-rpk-test.yml"
+  pull_request:
+    paths:
+      - "samples/band9-install-test/**"
+      - ".github/workflows/band9-rpk-test.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-rpk:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: samples/band9-install-test
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+          cache-dependency-path: samples/band9-install-test/package.json
+
+      - name: Install Vela build toolkit
+        run: npm install
+
+      - name: Build debug RPK
+        run: npm run build
+
+      - name: Upload RPK
+        uses: actions/upload-artifact@v4
+        with:
+          name: Band9-Install-Test-RPK
+          path: samples/band9-install-test/dist/**/*.rpk
+          if-no-files-found: error
