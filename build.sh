@@ -254,7 +254,7 @@ done
 for p in "${PATCHES[@]}"; do
     [ -f "$p/locale-config-enabled" ] || continue
     if ! grep -q 'android:localeConfig=' "$SRC/AndroidManifest.xml"; then
-        perl -0777 -i -pe 's/<application\b/<application android:localeConfig="@xml\/locales_config"/' "$SRC/AndroidManifest.xml"
+        perl -0777 -i -pe 's/<application\b/<application android:localeConfig="\@xml\/locales_config"/' "$SRC/AndroidManifest.xml"
     fi
 done
 
