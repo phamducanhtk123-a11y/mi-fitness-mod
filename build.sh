@@ -1,13 +1,13 @@
 #!/usr/bin/env bash
-# Builds the personal band-mod of Mi Fitness from a stock split bundle.
+# Tạo bản Mi Fitness Mod từ gói ứng dụng Mi Fitness gốc.
 #
 #   ./build.sh [path/to/target.apks]
 #   ./build.sh --tests-only            compile the Java parts of patches/ and run their tests, no APK
 #   FIRMWARE_INSTALL=0 ./build.sh      build without patches/12-firmware-install
 #
-# Steps: compile and test patches/*/src (javac -> d8 -> smali) -> merge splits (APKEditor) ->
-# decompile (apktool) -> apply patches/ in order -> build -> zipalign -> sign with the persistent
-# key in keys/ -> verify.
+# Các bước: biên dịch và kiểm thử patches/*/src (javac -> d8 -> smali) -> hợp nhất các gói (APKEditor) ->
+# giải mã (apktool) -> áp dụng lần lượt các bản vá -> đóng gói -> zipalign -> ký bằng khóa cố định
+# trong keys/ -> xác minh.
 # Tools are looked up in tools/ and the Android SDK; override with the variables below.
 set -euo pipefail
 
@@ -45,8 +45,8 @@ RECORDER_EXPERIMENT="${RECORDER_EXPERIMENT:-0}"
 case "$RECORDER_EXPERIMENT" in 0|1) ;; *) die "RECORDER_EXPERIMENT must be 0 or 1" ;; esac
 # Build number of the mod for this app version: release tag v<versionName>-band-<BAND_BUILD>
 BAND_BUILD="${BAND_BUILD:-1}"
-# Temporary Russian for a bundle without the ru split: RU_FROM=<version in archive/> takes values-ru of that
-# version (only names, formats and tags that still fit; scripts/ru_from.pl). Leave empty for a bundle with Russian.
+# Bản dịch tiếng Nga tạm thời cho gói không có phân vùng ru: RU_FROM=<phiên bản trong kho lưu trữ/> lấy values-ru của
+# phiên bản đó (chỉ lấy mục có tên, định dạng và thẻ khớp; scripts/ru_from.pl). Để trống nếu gói đã có tiếng Nga.
 RU_FROM="${RU_FROM:-}"
 case "$BAND_BUILD" in ""|*[!0-9]*) echo "ERROR: BAND_BUILD must be a number" >&2; exit 1 ;; esac
 if [ "${1:-}" != "--tests-only" ] && [ ! -f "$ROOT/release/notes-band-$BAND_BUILD.md" ]; then
@@ -327,6 +327,7 @@ for p in "${PATCHES[@]}"; do
     fi
     [ -f "$p/strings-en.xml" ] && add_strings "$SRC/res/values/strings.xml" "$p/strings-en.xml"
     [ -f "$p/strings-ru.xml" ] && add_strings "$SRC/res/values-ru/strings.xml" "$p/strings-ru.xml"
+    [ -f "$p/strings-vi.xml" ] && add_strings "$SRC/res/values-vi/strings.xml" "$p/strings-vi.xml"
     if [ -f "$p/manifest-activity.xml" ]; then
         sed -i 's/\r$//' "$SRC/AndroidManifest.xml"
         while IFS= read -r line; do
