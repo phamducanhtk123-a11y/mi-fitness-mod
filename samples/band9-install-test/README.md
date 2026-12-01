@@ -11,16 +11,27 @@ A tiny Xiaomi Vela Quick App used only to test whether the paired Smart Band 9 a
 
 This app does not request health, location, network, or phone permissions. It does not read personal data, change watch settings, or modify firmware.
 
-## Build
+## Build without a laptop
 
-Open this folder as a Xiaomi Vela JS Quick App project in Xiaomi AIoT-IDE and use its build/package command to generate the RPK file. The Vela toolchain and signing configuration are not bundled in this repository, so the Android APK build script does not produce the RPK.
+This project includes the public AIoT-toolkit CLI as a pinned development dependency.
+
+Run from this folder:
+
+```bash
+npm install
+npm run build
+```
+
+The build should create a debug RPK under dist/. The GitHub Actions workflow also runs this build when the sample project changes and uploads the RPK as the artifact named Band9-Install-Test-RPK.
+
+You can download that artifact from the Actions run page. The RPK is not an Android APK; it is the app package for the watch.
 
 ## Install test
 
 Target setup: Mi Fitness 3.60.0i + Xiaomi Smart Band 9 firmware 2.3.98.
 
-1. Build the project to an RPK file in AIoT-IDE.
-2. Pair and connect the Band 9 in Mi Fitness Mod.
+1. Download the RPK artifact produced by GitHub Actions.
+2. Open Mi Fitness Mod and make sure the Band 9 is paired and connected.
 3. Open the mod's Third-party apps screen.
 4. Choose the generated RPK; check that the package is vn.phamducanh.band9installtest.
 5. Confirm installation and wait for the final status.
