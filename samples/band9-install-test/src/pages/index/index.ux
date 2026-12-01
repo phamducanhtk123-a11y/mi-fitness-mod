@@ -1,0 +1,52 @@
+<template>
+  <div class="page">
+    <text class="eyebrow">MI FITNESS MOD</text>
+    <text class="title">Band 9</text>
+    <text class="subtitle">INSTALL TEST</text>
+    <div class="status">
+      <text class="status-mark">OK</text>
+      <text class="status-text">APP RUNNING</text>
+    </div>
+    <text class="body">Neu ban nhin thay man hinh nay tren vong deo tay, ung dung RPK da duoc cai va khoi chay.</text>
+    <text class="counter">Luot cham: {{count}}</text>
+    <input class="btn" type="button" value="KIEM TRA CAM UNG" onclick="tapTest">
+    <text class="footer">Vela Quick App - Test build 1</text>
+  </div>
+</template>
+
+<style>
+.page {
+  width: 100%;
+  height: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #101B2B;
+  padding: 8px;
+}
+.eyebrow { color: #83B8E8; font-size: 9px; font-weight: bold; }
+.title { color: #FFFFFF; font-size: 25px; font-weight: bold; margin-top: 4px; }
+.subtitle { color: #A9C7E5; font-size: 10px; margin-top: 1px; }
+.status {
+  width: 84px; height: 27px; margin-top: 12px; border-radius: 14px;
+  background-color: #174E42; flex-direction: row; justify-content: center; align-items: center;
+}
+.status-mark { color: #66E0B4; font-size: 12px; margin-right: 4px; }
+.status-text { color: #B7F4DC; font-size: 9px; font-weight: bold; }
+.body { width: 88%; color: #D5E2EF; font-size: 10px; text-align: center; margin-top: 12px; }
+.counter { color: #FFFFFF; font-size: 12px; margin-top: 11px; }
+.btn {
+  width: 88%; height: 34px; margin-top: 9px; border-radius: 17px;
+  background-color: #3988C8; color: #FFFFFF; font-size: 10px; font-weight: bold;
+}
+.footer { color: #8295A9; font-size: 8px; margin-top: 11px; }
+</style>
+
+<script>
+export default {
+  private: { count: 0 },
+  tapTest () {
+    this.count += 1
+  }
+}
+</script>
