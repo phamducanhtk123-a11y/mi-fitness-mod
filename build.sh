@@ -250,6 +250,13 @@ for p in "${PATCHES[@]}"; do
     [ -d "$p/res" ] || continue
     cp -r "$p/res/." "$SRC/res/"
 done
+# Enable Android 13+ per-app language selection for patches that provide locales_config.xml.
+for p in "${PATCHES[@]}"; do
+    [ -f "$p/locale-config-enabled" ] || continue
+    if ! grep -q 'android:localeConfig=' "$SRC/AndroidManifest.xml"; then
+        perl -0777 -i -pe 's/<application\b/<application android:localeConfig="@xml\/locales_config"/' "$SRC/AndroidManifest.xml"
+    fi
+done
 
 # Is the member (" name(args)ret" or " name:type") declared by the class or by one of its parents and interfaces?
 # App classes are searched in the decompiled tree (declaration lines only), framework classes (java/, android/)
