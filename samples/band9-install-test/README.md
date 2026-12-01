@@ -1,48 +1,48 @@
-# Band 9 Install Test
+# Ứng dụng thử cài đặt cho Band 9
 
-A tiny Xiaomi Vela Quick App used only to test whether the paired Smart Band 9 accepts a third-party RPK and can launch it.
+Đây là ứng dụng Xiaomi Vela tối giản, chỉ dùng để kiểm tra xem Smart Band 9 đã ghép nối có chấp nhận gói ứng dụng RPK bên thứ ba và có thể khởi chạy ứng dụng đó hay không.
 
-## Successful test
+## Dấu hiệu thử nghiệm thành công
 
-1. Mi Fitness Mod reports installation completed.
-2. The watch shows BAND 9 - INSTALL TEST.
-3. APP RUNNING is visible.
-4. Tapping KIEM TRA CAM UNG increments the counter.
+1. Mi Fitness Mod thông báo cài đặt hoàn tất.
+2. Vòng hiển thị tên **THỬ NGHIỆM BAND 9**.
+3. Màn hình hiển thị trạng thái **ỨNG DỤNG ĐANG CHẠY**.
+4. Chạm nút **KIỂM TRA CẢM ỨNG** làm bộ đếm tăng lên.
 
-This app does not request health, location, network, or phone permissions. It does not read personal data, change watch settings, or modify firmware.
+Ứng dụng không yêu cầu quyền sức khỏe, vị trí, mạng hoặc quyền trên điện thoại. Ứng dụng không đọc dữ liệu cá nhân, thay đổi cài đặt vòng hay sửa đổi phần mềm vòng.
 
-## Build without a laptop
+## Đóng gói khi không có máy tính
 
-This project includes the public AIoT-toolkit CLI as a pinned development dependency.
+Dự án sử dụng giao diện dòng lệnh AIoT-toolkit công khai, được ghim phiên bản trong phần phụ thuộc phát triển.
 
-Run from this folder:
+Chạy trong thư mục này:
 
 ```bash
 npm install
 npm run build
 ```
 
-The build should create a debug RPK under dist/. The GitHub Actions workflow also runs this build when the sample project changes and uploads the RPK as the artifact named Band9-Install-Test-RPK.
+Lệnh biên dịch sẽ tạo gói RPK thử nghiệm. Quy trình GitHub Actions cũng tự chạy khi dự án mẫu thay đổi và tải gói lên với tên kết quả `Band9-Install-Test-RPK`.
 
-You can download that artifact from the Actions run page. The RPK is not an Android APK; it is the app package for the watch.
+Tải gói từ trang chạy GitHub Actions. RPK không phải APK Android; đây là gói ứng dụng dành cho vòng đeo tay.
 
-## Install test
+## Cách thử cài đặt
 
-Target setup: Mi Fitness 3.60.0i + Xiaomi Smart Band 9 firmware 2.3.98.
+Thiết bị mục tiêu: Mi Fitness 3.60.0i + Xiaomi Smart Band 9, phiên bản phần mềm 2.3.98.
 
-1. Download the RPK artifact produced by GitHub Actions.
-2. Open Mi Fitness Mod and make sure the Band 9 is paired and connected.
-3. Open the mod's Third-party apps screen.
-4. Choose the generated RPK; check that the package is vn.phamducanh.band9installtest.
-5. Confirm installation and wait for the final status.
-6. Open the app on the band and verify the screen and touch counter.
+1. Tải gói RPK từ kết quả GitHub Actions.
+2. Mở Mi Fitness Mod và bảo đảm Band 9 đã ghép nối, đang kết nối.
+3. Mở mục **Ứng dụng bên thứ ba** trong bản sửa đổi.
+4. Chọn tệp RPK vừa tạo; kiểm tra mã gói là `vn.phamducanh.band9installtest`.
+5. Xác nhận cài đặt và chờ trạng thái cuối cùng.
+6. Mở ứng dụng trên vòng, kiểm tra nội dung màn hình và bộ đếm chạm.
 
-If installation fails, record the exact status/error from Mi Fitness Mod and the model/firmware shown in the app. An app appearing in the list is not proof that it launches; verify the screen on the band too.
+Nếu cài đặt thất bại, hãy ghi lại chính xác trạng thái hoặc thông báo lỗi từ Mi Fitness Mod cùng mẫu thiết bị và phiên bản phần mềm hiển thị trong ứng dụng. Ứng dụng xuất hiện trong danh sách chưa chứng minh ứng dụng chạy được; cần mở trực tiếp trên vòng để xác nhận.
 
-## Package
+## Thông tin gói
 
-- Package: vn.phamducanh.band9installtest
-- App name: Band9
-- Version: 1.0.0 (versionCode 1)
-- Target: Vela watch (deviceTypeList: watch)
-- Design width: 96 dp, intended for the 192 px wide Smart Band 9 screen
+- Mã gói: `vn.phamducanh.band9installtest`
+- Tên hiển thị: Thử nghiệm Band 9
+- Phiên bản: 1.0.0 (mã phiên bản 1)
+- Thiết bị đích: đồng hồ Vela (`deviceTypeList: watch`)
+- Chiều rộng thiết kế: 96 dp, dành cho màn hình Smart Band 9 rộng 192 px
