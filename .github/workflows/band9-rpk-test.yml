@@ -1,4 +1,4 @@
-name: Build Band 9 RPK test app
+name: Đóng gói ứng dụng thử nghiệm RPK cho Band 9
 
 on:
   push:
@@ -16,43 +16,44 @@ permissions:
 
 jobs:
   build-rpk:
+    name: Biên dịch và đóng gói RPK
     runs-on: ubuntu-latest
     defaults:
       run:
         working-directory: samples/band9-install-test
     steps:
-      - name: Checkout source
+      - name: Lấy mã nguồn
         uses: actions/checkout@v4
 
-      - name: Set up Node.js
+      - name: Thiết lập Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "20"
           cache: npm
           cache-dependency-path: samples/band9-install-test/package.json
 
-      - name: Install Vela build toolkit
+      - name: Cài bộ công cụ biên dịch Vela
         run: npm install
 
-      - name: Build debug RPK
+      - name: Biên dịch ứng dụng thử nghiệm
         run: npm run build
 
-      - name: Locate generated RPK
+      - name: Tìm gói RPK vừa tạo
         id: locate-rpk
         working-directory: .
         shell: bash
         run: |
           RPK_PATH="$(find samples/band9-install-test -type f -iname '*.rpk' -print -quit)"
           if [ -z "$RPK_PATH" ]; then
-            echo "::error::Build command finished but no .rpk file exists under samples/band9-install-test."
-            echo "Files produced by the build:"
+            echo "::error::Lệnh biên dịch đã chạy xong nhưng không tìm thấy tệp .rpk trong samples/band9-install-test."
+            echo "Danh sách tệp được tạo:"
             find samples/band9-install-test -maxdepth 5 -type f -print | sort
             exit 1
           fi
-          echo "Found RPK: $RPK_PATH"
+          echo "Đã tìm thấy gói RPK: $RPK_PATH"
           echo "path=$RPK_PATH" >> "$GITHUB_OUTPUT"
 
-      - name: Upload RPK
+      - name: Tải gói RPK lên kết quả chạy
         uses: actions/upload-artifact@v4
         with:
           name: Band9-Install-Test-RPK
