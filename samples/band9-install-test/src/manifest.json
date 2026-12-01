@@ -11,9 +11,9 @@
     "designWidth": 96
   },
   "router": {
-    "entry": "Index",
+    "entry": "pages/index",
     "pages": {
-      "Index": {
+      "pages/index": {
         "component": "index",
         "path": "/"
       }
